@@ -44,7 +44,7 @@ LocalSize  = 8;      % element's size (4 nodes * 2 dofs)
 if ScaleMesh < 1
     nxElems = 1;  nyElems = 1;                 % 1x1 mesh
 else
-    nxElems = 4*ScaleMesh;                     % discretization in x-direction
+    nxElems = 1*ScaleMesh;                     % discretization in x-direction
     nyElems = 1*ScaleMesh;                     % discretization in y-direction
 end
 NumberOfElems = nxElems*nyElems;
